@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "MinesweeperConsoleApp/1.0.0": {
+        "dependencies": {
+          "MinesweeperClassLibrary": "1.0.0"
+        },
+        "runtime": {
+          "MinesweeperConsoleApp.dll": {}
+        }
+      },
+      "MinesweeperClassLibrary/1.0.0": {
+        "runtime": {
+          "MinesweeperClassLibrary.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MinesweeperConsoleApp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "MinesweeperClassLibrary/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

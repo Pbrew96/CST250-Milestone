@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MinesweeperConsoleApp", "MinesweeperConsoleApp\MinesweeperConsoleApp.csproj", "{645085CA-2AF5-480B-8D12-765FC056FE78}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MinesweeperClassLibrary", "MinesweeperClassLibrary\MinesweeperClassLibrary.csproj", "{F92F74FE-AC21-42EC-9A90-F2BDA3E7EFC5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MinesweeperClassLibrary.Tests", "MinesweeperClassLibrary.Tests\MinesweeperClassLibrary.Tests.csproj", "{025B1B0E-E1DC-4F1F-A845-0B0DC0E2DE82}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{645085CA-2AF5-480B-8D12-765FC056FE78}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{645085CA-2AF5-480B-8D12-765FC056FE78}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{645085CA-2AF5-480B-8D12-765FC056FE78}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{645085CA-2AF5-480B-8D12-765FC056FE78}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F92F74FE-AC21-42EC-9A90-F2BDA3E7EFC5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F92F74FE-AC21-42EC-9A90-F2BDA3E7EFC5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F92F74FE-AC21-42EC-9A90-F2BDA3E7EFC5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F92F74FE-AC21-42EC-9A90-F2BDA3E7EFC5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{025B1B0E-E1DC-4F1F-A845-0B0DC0E2DE82}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{025B1B0E-E1DC-4F1F-A845-0B0DC0E2DE82}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{025B1B0E-E1DC-4F1F-A845-0B0DC0E2DE82}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{025B1B0E-E1DC-4F1F-A845-0B0DC0E2DE82}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
