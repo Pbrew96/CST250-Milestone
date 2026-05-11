@@ -96,13 +96,7 @@ public class BoardLogic
         return count;
     }
 
-    /// <summary>
-    /// Determines the game state.
-    /// </summary>
-    public GameState DetermineGameState(BoardModel board)
-    {
-        return board.GameState;
-    }
+  
 
     /// <summary>
     /// Placeholder for using a special bonus.
@@ -129,5 +123,40 @@ public class BoardLogic
         }
 
         return score;
+    }
+    /// <summary>
+    /// Determines the game state.
+    /// </summary>
+    public GameState DetermineGameState(BoardModel board)
+    {
+        bool allSafeCellsVisited = true;
+
+        for (int row = 0; row < board.Size; row++)
+        {
+            for (int col = 0; col < board.Size; col++)
+            {
+                CellModel cell = board.Cells[row, col];
+
+                if (cell.IsBomb && cell.IsVisited)
+                {
+                    board.GameState = GameState.GameLost;
+                    return GameState.GameLost;
+                }
+
+                if (!cell.IsBomb && !cell.IsVisited && !cell.IsFlagged)
+                {
+                    allSafeCellsVisited = false;
+                }
+            }
+        }
+
+        if (allSafeCellsVisited)
+        {
+            board.GameState = GameState.GameWon;
+            return GameState.GameWon;
+        }
+
+        board.GameState = GameState.StillPlaying;
+        return GameState.StillPlaying;
     }
 }

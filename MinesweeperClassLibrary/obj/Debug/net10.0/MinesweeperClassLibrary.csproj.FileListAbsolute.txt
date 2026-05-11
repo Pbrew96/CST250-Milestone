@@ -9,3 +9,15 @@
 /Users/patrick/CST250/Milestone/MineSweeperMS1/MinesweeperClassLibrary/obj/Debug/net10.0/refint/MinesweeperClassLibrary.dll
 /Users/patrick/CST250/Milestone/MineSweeperMS1/MinesweeperClassLibrary/obj/Debug/net10.0/MinesweeperClassLibrary.pdb
 /Users/patrick/CST250/Milestone/MineSweeperMS1/MinesweeperClassLibrary/obj/Debug/net10.0/ref/MinesweeperClassLibrary.dll
+C:\Users\got_h\source\repos\Milestone\MinesweeperClassLibrary\obj\Debug\net10.0\MinesweeperClassLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\got_h\source\repos\Milestone\MinesweeperClassLibrary\obj\Debug\net10.0\MinesweeperClassLibrary.AssemblyInfoInputs.cache
+C:\Users\got_h\source\repos\Milestone\MinesweeperClassLibrary\obj\Debug\net10.0\MinesweeperClassLibrary.AssemblyInfo.cs
+C:\Users\got_h\source\repos\Milestone\MinesweeperClassLibrary\obj\Debug\net10.0\MinesweeperClassLibrary.csproj.CoreCompileInputs.cache
+C:\Users\got_h\source\repos\Milestone\MinesweeperClassLibrary\obj\Debug\net10.0\MinesweeperClassLibrary.sourcelink.json
+C:\Users\got_h\source\repos\Milestone\MinesweeperClassLibrary\obj\Debug\net10.0\MinesweeperClassLibrary.dll
+C:\Users\got_h\source\repos\Milestone\MinesweeperClassLibrary\obj\Debug\net10.0\refint\MinesweeperClassLibrary.dll
+C:\Users\got_h\source\repos\Milestone\MinesweeperClassLibrary\obj\Debug\net10.0\MinesweeperClassLibrary.pdb
+C:\Users\got_h\source\repos\Milestone\MinesweeperClassLibrary\bin\Debug\net10.0\MinesweeperClassLibrary.deps.json
+C:\Users\got_h\source\repos\Milestone\MinesweeperClassLibrary\bin\Debug\net10.0\MinesweeperClassLibrary.dll
+C:\Users\got_h\source\repos\Milestone\MinesweeperClassLibrary\bin\Debug\net10.0\MinesweeperClassLibrary.pdb
+C:\Users\got_h\source\repos\Milestone\MinesweeperClassLibrary\obj\Debug\net10.0\ref\MinesweeperClassLibrary.dll

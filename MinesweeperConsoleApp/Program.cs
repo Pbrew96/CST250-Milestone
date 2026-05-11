@@ -17,23 +17,85 @@ public class Program
 
         BoardLogic boardLogic = new BoardLogic();
 
-        BoardModel firstBoard = new BoardModel(10);
-        firstBoard.Difficulty = 1;
+        BoardModel board = new BoardModel(10);
+        board.Difficulty = 1;
 
-        boardLogic.SetupBombs(firstBoard);
-        boardLogic.CountBombsNearby(firstBoard);
+        boardLogic.SetupBombs(board);
+        boardLogic.CountBombsNearby(board);
 
-        Console.WriteLine("Here is the answer key for the first board");
-        PrintAnswers(firstBoard);
+        // Add one reward for testing
+        board.Cells[1, 1].HasSpecialReward = true;
 
-        BoardModel secondBoard = new BoardModel(15);
-        secondBoard.Difficulty = 1;
+        GameState state = GameState.StillPlaying;
 
-        boardLogic.SetupBombs(secondBoard);
-        boardLogic.CountBombsNearby(secondBoard);
+        while (state == GameState.StillPlaying)
+        {
+            PrintBoard(board);
 
-        Console.WriteLine("Here is the answer key for the second board");
-        PrintAnswers(secondBoard);
+            int row;
+            Console.WriteLine("Enter the row number:");
+
+            while (!int.TryParse(Console.ReadLine(), out row) || row < 0 || row >= board.Size)
+            {
+                Console.WriteLine("Invalid row. Enter a number between 0 and " + (board.Size - 1));
+            }
+
+            int col;
+            Console.WriteLine("Enter the column number:");
+
+            while (!int.TryParse(Console.ReadLine(), out col) || col < 0 || col >= board.Size)
+            {
+                Console.WriteLine("Invalid column. Enter a number between 0 and " + (board.Size - 1));
+            }
+
+            int move;
+            Console.WriteLine("Enter 1 to visit the cell, 2 to flag the cell, 3 to use a reward:");
+
+            while (!int.TryParse(Console.ReadLine(), out move) || move < 1 || move > 3)
+            {
+                Console.WriteLine("Invalid move. Enter 1, 2, or 3.");
+            }
+
+            if (move == 1)
+            {
+                board.Cells[row, col].IsVisited = true;
+
+                if (board.Cells[row, col].HasSpecialReward)
+                {
+                    board.RewardsRemaining++;
+                    Console.WriteLine("You found a reward!");
+                }
+            }
+            else if (move == 2)
+            {
+                board.Cells[row, col].IsFlagged = true;
+            }
+            else if (move == 3)
+            {
+                if (board.RewardsRemaining > 0)
+                {
+                    Console.WriteLine($"Is it a bomb? {board.Cells[row, col].IsBomb}");
+                    board.RewardsRemaining--;
+                }
+                else
+                {
+                    Console.WriteLine("You do not have any rewards to use.");
+                }
+            }
+
+            state = boardLogic.DetermineGameState(board);
+        }
+
+        PrintBoard(board);
+
+        if (state == GameState.GameWon)
+        {
+            Console.WriteLine("Congratulations! You won!");
+        }
+        else
+        {
+            Console.WriteLine("You hit a bomb. Game over.");
+        }
     }
 
     public static void PrintAnswers(BoardModel board)
@@ -119,6 +181,51 @@ public class Program
         else
         {
             Console.ForegroundColor = ConsoleColor.Yellow;
+        }
+    }
+    public static void PrintBoard(BoardModel board)
+    {
+        Console.WriteLine("Here is the current board");
+
+        PrintColumnNumbers(board.Size);
+        PrintDividerLine(board.Size);
+
+        for (int row = 0; row < board.Size; row++)
+        {
+            Console.Write(row.ToString().PadLeft(2) + " ");
+
+            for (int col = 0; col < board.Size; col++)
+            {
+                Console.Write("| ");
+
+                CellModel cell = board.Cells[row, col];
+
+                if (cell.IsFlagged)
+                {
+                    Console.Write("F");
+                }
+                else if (!cell.IsVisited)
+                {
+                    Console.Write("?");
+                }
+                else if (cell.IsBomb)
+                {
+                    Console.Write("B");
+                }
+                else if (cell.NumberOfBombNeighbors > 0)
+                {
+                    Console.Write(cell.NumberOfBombNeighbors);
+                }
+                else
+                {
+                    Console.Write(".");
+                }
+
+                Console.Write(" ");
+            }
+
+            Console.WriteLine("|");
+            PrintDividerLine(board.Size);
         }
     }
 }
